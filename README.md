@@ -1,2 +1,0 @@
-# BookStore
-Inteview Preperation
